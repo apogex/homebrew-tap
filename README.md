@@ -5,15 +5,16 @@ Official Homebrew tap for [Corbase](https://github.com/apogex/corbase) — a loc
 ## Installation
 
 ```bash
-brew install --cask --no-quarantine apogex/tap/corbase
+brew install --cask apogex/tap/corbase
+xattr -cr "/Applications/Corbase.app"
 ```
 
-> `--no-quarantine` skips attaching macOS `com.apple.quarantine` so the unsigned open-source app launches without Gatekeeper warnings.
+> Corbase is currently distributed without a paid Apple Developer certificate, and Homebrew 5+ removed `--no-quarantine`. Run `xattr -cr "/Applications/Corbase.app"` once after the first install (or open **System Settings → Privacy & Security → Open Anyway**) so macOS Gatekeeper allows the unsigned app to launch.
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask --no-quarantine corbase
+brew upgrade --cask corbase
 ```
 
 ## Uninstall
