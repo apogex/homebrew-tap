@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Official Homebrew tap for [Corbase](https://github.com/apogex/corbase) — a local-first Apple Health and endurance training analytics desktop app.
+Official Homebrew tap for [Corbase](https://corbase.app) ([GitHub](https://github.com/apogex/corbase)) - local-first Apple Health recovery, sleep, and endurance analytics for macOS.
 
 ## Installation
 
