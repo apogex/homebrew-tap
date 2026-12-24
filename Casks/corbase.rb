@@ -1,6 +1,6 @@
 cask "corbase" do
-  version "1.1.1"
-  sha256 "aef07459ec2957a3382cdd4896e67ffab6d712ca51c488657c25307d1cc23e3d"
+  version "2.0.0"
+  sha256 "bb85d6e46774ea4b80808499d1b7ce4199696dafb0632f70bae9568876e1fb14"
 
   url "https://github.com/apogex/corbase/releases/download/v#{version}/Corbase_#{version}_aarch64.dmg"
   name "Corbase"
@@ -24,10 +24,4 @@ cask "corbase" do
     "~/Library/Saved Application State/com.apogex.corbase.savedState",
     "~/Library/WebKit/com.apogex.corbase",
   ]
-
-  caveats <<~EOS
-    Corbase is currently unsigned (no paid Apple Developer certificate).
-    If macOS blocks the first launch, clear the quarantine flag with:
-      xattr -cr "/Applications/Corbase.app"
-  EOS
 end
