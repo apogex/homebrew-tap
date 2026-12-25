@@ -6,10 +6,9 @@ Official Homebrew tap for [Corbase](https://corbase.app) ([GitHub](https://githu
 
 ```bash
 brew install --cask apogex/tap/corbase
-xattr -cr "/Applications/Corbase.app"
 ```
 
-> Corbase is currently distributed without a paid Apple Developer certificate, and Homebrew 5+ removed `--no-quarantine`. Run `xattr -cr "/Applications/Corbase.app"` once after the first install (or open **System Settings → Privacy & Security → Open Anyway**) so macOS Gatekeeper allows the unsigned app to launch.
+> Official macOS builds are **code-signed with Developer ID and notarized by Apple** - no Gatekeeper or Terminal workarounds required. Upgrading from an unsigned `v1.1.x` build? macOS may prompt once to re-allow folder access (`Downloads` / `iCloud Drive`) because of the new Developer ID signature.
 
 ## Upgrade
 
